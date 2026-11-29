@@ -1,12 +1,12 @@
 [
-  { "name": "Development", "description": "Editores, IDEs e ferramentas de desenvolvimento" },
-  { "name": "Utilities", "description": "Utilitários e ferramentas de linha de comando" },
-  { "name": "Internet", "description": "Navegadores, clientes de e-mail e comunicação" },
-  { "name": "Multimedia", "description": "Áudio, vídeo e players de mídia" },
-  { "name": "Graphics", "description": "Edição de imagem, desenho e design" },
-  { "name": "Office", "description": "Produtividade, notas e documentos" },
-  { "name": "Security", "description": "Gerenciadores de senhas e privacidade" },
-  { "name": "Games", "description": "Jogos open source" },
-  { "name": "Science", "description": "Ferramentas científicas e de pesquisa" },
-  { "name": "Other", "description": "Outros aplicativos" }
+  { "name": "Development", "description": "Editors, IDEs, and developer tools" },
+  { "name": "Utilities", "description": "System utilities and command-line tools" },
+  { "name": "Internet", "description": "Browsers, email clients, and communication apps" },
+  { "name": "Multimedia", "description": "Audio, video, and media players" },
+  { "name": "Graphics", "description": "Image editing, drawing, and design tools" },
+  { "name": "Office", "description": "Productivity, notes, and document suites" },
+  { "name": "Security", "description": "Password managers and privacy tools" },
+  { "name": "Games", "description": "Open-source games and launchers" },
+  { "name": "Science", "description": "Scientific and research software" },
+  { "name": "Other", "description": "Other open-source applications" }
 ]

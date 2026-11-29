@@ -24,11 +24,11 @@ export function formatBytes(bytes) {
     return Math.round(mb) + ' MB';
 }
 
-const MONTHS_PT = ['jan.', 'fev.', 'mar.', 'abr.', 'mai.', 'jun.', 'jul.', 'ago.', 'set.', 'out.', 'nov.', 'dez.'];
+const MONTHS_EN = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 
-export function formatDatePtBr(isoString) {
+export function formatDate(isoString) {
     if (!isoString) return '-';
     const d = new Date(isoString);
     if (Number.isNaN(d.getTime())) return isoString.slice(0, 10);
-    return `${d.getUTCDate()} de ${MONTHS_PT[d.getUTCMonth()]} de ${d.getUTCFullYear()}`;
+    return `${MONTHS_EN[d.getUTCMonth()]} ${d.getUTCDate()}, ${d.getUTCFullYear()}`;
 }

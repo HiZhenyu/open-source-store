@@ -121,7 +121,7 @@ async function webCall(cmd, args) {
             `https://api.github.com/search/repositories?q=${encodeURIComponent(q)}&sort=stars&order=desc&per_page=30`,
             { headers: { Accept: 'application/vnd.github+json' } },
         );
-        if (!r.ok) throw new Error(`GitHub API HTTP ${r.status} (limite de requisições atingido?)`);
+        if (!r.ok) throw new Error(`GitHub API HTTP ${r.status} (rate limit exceeded?)`);
         const j = await r.json();
         const items = (j.items || []).filter(isSafeDemoRepo).map(it => {
             const ageDays = it.created_at ? (Date.now() - Date.parse(it.created_at)) / 86_400_000 : 0;
@@ -166,5 +166,5 @@ async function webCall(cmd, args) {
         window.open(args.url, '_blank', 'noopener,noreferrer');
         return;
     }
-    throw new Error('Disponível apenas no app desktop (abra com npm run tauri:dev)');
+    throw new Error('Available only in the desktop app (download from GitHub Releases or run npm run tauri:dev)');
 }

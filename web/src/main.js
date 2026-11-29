@@ -25,7 +25,7 @@ async function init() {
         await updateAllButton();
 
         if (!isTauri) {
-            showStatus('Modo navegador (demo): catálogo direto do GitHub. Para instalar apps, abra pelo desktop: npm run tauri:dev', 10000);
+            showStatus('Browser mode (demo): live catalog from GitHub. To install apps locally, download the desktop app from Releases or run: npm run tauri:dev', 10000);
         }
 
         await onDownloadProgress((p) => {
@@ -42,10 +42,10 @@ async function init() {
             renderAll();
         });
 
-        console.log('Open Source Store (Rust/Tauri) inicializado');
+        console.log('Open Source Store (Rust/Tauri) initialized');
     } catch (error) {
-        console.error('Falha ao inicializar:', error);
-        dom.appsGrid.innerHTML = `<div class="no-results"><p>Erro ao carregar: ${esc(error?.message || error)}</p></div>`;
+        console.error('Initialization failed:', error);
+        dom.appsGrid.innerHTML = `<div class="no-results"><p>Failed to load: ${esc(error?.message || error)}</p></div>`;
     }
 }
 
@@ -54,13 +54,13 @@ async function loadCatalog(forceRefresh) {
     state.catalogApps = res.apps || [];
     state.apps = [...state.catalogApps];
     if (res.offline) {
-        showStatus('API do GitHub indisponível (limite de requisições ou sem rede). Modo offline: abra o menu ☰ → Configurações e cole seu token do GitHub para carregar tudo.', 12000);
+        showStatus('GitHub API unavailable (rate limit or offline). Open ☰ → Settings and paste a GitHub token to load live data.', 12000);
     } else if (res.from_seed) {
-        showStatus(`Catálogo curado carregado: ${res.total} apps (use a busca para pesquisar ao vivo no GitHub)`);
+        showStatus(`Curated catalog loaded: ${res.total} apps (use search to query GitHub live)`);
     } else if (res.from_cache) {
-        showStatus('Catálogo carregado do cache local');
+        showStatus('Catalog loaded from local cache');
     } else {
-        showStatus(`Catálogo atualizado do GitHub: ${res.total} apps`);
+        showStatus(`Catalog updated from GitHub: ${res.total} apps`);
     }
 }
 
@@ -85,20 +85,20 @@ async function loadCategories() {
 async function loadDownloadsPath() {
     try {
         const p = await call('get_downloads_path');
-        dom.downloadsPath.textContent = 'Downloads salvos em: ' + p;
+        dom.downloadsPath.textContent = 'Downloads saved to: ' + p;
     } catch {
-        /* fora do Tauri (navegador) */
+        /* running outside Tauri (browser mode) */
     }
 }
 
 async function refreshCatalog() {
-    showStatus('Buscando no GitHub...');
+    showStatus('Fetching from GitHub...');
     try {
         await Promise.all([loadCatalog(true), loadInstalled()]);
         renderAll();
         await updateAllButton();
     } catch (e) {
-        showStatus('Erro ao atualizar: ' + (e?.message || e));
+        showStatus('Update failed: ' + (e?.message || e));
     }
 }
 
@@ -114,7 +114,7 @@ function onSearchKey(e) {
             state.apps = [...state.catalogApps];
             state.currentSearch = '';
             state.currentFilter = 'all';
-            dom.storeTitle.textContent = 'NÃO INSTALADOS';
+            dom.storeTitle.textContent = 'AVAILABLE APPS';
             renderAll();
         } else if (q.length >= 3) {
             // filter locally first for instant feedback, then search GitHub
@@ -134,21 +134,21 @@ async function searchGitHub() {
     if (!q) {
         state.apps = [...state.catalogApps];
         state.currentFilter = 'all';
-        dom.storeTitle.textContent = 'NÃO INSTALADOS';
+        dom.storeTitle.textContent = 'AVAILABLE APPS';
         renderAll();
         return;
     }
-    showStatus(`Buscando "${q}" no GitHub...`);
+    showStatus(`Searching "${q}" on GitHub...`);
     try {
         const res = await call('search_apps', { query: q });
         state.apps = res.apps || [];
         state.currentFilter = 'all';
-        dom.storeTitle.textContent = `RESULTADOS PARA "${q.toUpperCase()}" (${res.total})`;
+        dom.storeTitle.textContent = `RESULTS FOR "${q.toUpperCase()}" (${res.total})`;
         renderAll();
         await updateAllButton();
-        showStatus(`${res.total} resultados para "${q}"`);
+        showStatus(`${res.total} results for "${q}"`);
     } catch (e) {
-        showStatus('Erro na busca: ' + (e?.message || e));
+        showStatus('Search error: ' + (e?.message || e));
     }
 }
 
@@ -194,7 +194,7 @@ function showAllApps(fromMenu = false) {
     state.currentFilter = 'all';
     state.currentSearch = '';
     dom.searchInput.value = '';
-    dom.storeTitle.textContent = 'NÃO INSTALADOS';
+    dom.storeTitle.textContent = 'AVAILABLE APPS';
     setActiveTab('apps');
     renderAll();
     if (fromMenu) closeMenuIfOpen();
@@ -203,7 +203,7 @@ function showAllApps(fromMenu = false) {
 function showInstalled(fromMenu = false) {
     restoreCatalogView();
     state.currentFilter = 'installed';
-    dom.storeTitle.textContent = 'INSTALADOS';
+    dom.storeTitle.textContent = 'INSTALLED';
     setActiveTab('installed');
     renderAll();
     if (fromMenu) closeMenuIfOpen();
@@ -212,7 +212,7 @@ function showInstalled(fromMenu = false) {
 function showUpdates() {
     restoreCatalogView();
     state.currentFilter = 'updates';
-    dom.storeTitle.textContent = 'ATUALIZAÇÕES DISPONÍVEIS';
+    dom.storeTitle.textContent = 'AVAILABLE UPDATES';
     setActiveTab('apps');
     renderAll();
     closeMenuIfOpen();
@@ -222,7 +222,7 @@ async function updateAllButton() {
     try {
         const res = await call('get_apps_to_update');
         const n = res.total || 0;
-        dom.updateCount.textContent = `ATUALIZAR TODOS (${n})`;
+        dom.updateCount.textContent = `UPDATE ALL (${n})`;
         dom.updateCount.parentElement.disabled = n === 0;
         if (dom.notifDot) {
             dom.notifDot.classList.toggle('hidden', n === 0);
@@ -237,12 +237,12 @@ async function updateAll() {
         const res = await call('get_apps_to_update');
         const updates = res.apps || [];
         if (updates.length === 0) {
-            showStatus('Nenhum aplicativo para atualizar');
+            showStatus('No apps to update');
             return;
         }
         for (const app of updates) await downloadApp(app.id);
     } catch (e) {
-        showStatus('Erro: ' + (e?.message || e));
+        showStatus('Error: ' + (e?.message || e));
     }
 }
 
@@ -252,10 +252,10 @@ async function downloadApp(appId) {
         openDownloadModal(app ? app.name : appId);
         const res = await call('download_app', { appId });
         if (res && res.success === false) {
-            dom.downloadStatus.textContent = res.message || 'Falha no download';
+            dom.downloadStatus.textContent = res.message || 'Download failed';
         }
     } catch (e) {
-        dom.downloadStatus.textContent = 'Erro: ' + (e?.message || e);
+        dom.downloadStatus.textContent = 'Error: ' + (e?.message || e);
     }
 }
 
@@ -272,22 +272,22 @@ async function cancelDownload() {
 async function openInstalled(appId) {
     try {
         await call('open_installed', { appId });
-        showStatus('Abrindo aplicativo...');
+        showStatus('Opening app...');
     } catch (e) {
-        showStatus('Erro ao abrir: ' + (e?.message || e));
+        showStatus('Failed to open: ' + (e?.message || e));
     }
 }
 
 async function uninstallApp(appId) {
-    if (!confirm('Desinstalar este aplicativo? O arquivo baixado será removido.')) return;
+    if (!confirm('Uninstall this app? The downloaded file will be removed.')) return;
     try {
         await call('uninstall_app', { appId });
-        showStatus('Aplicativo desinstalado');
+        showStatus('App uninstalled');
         await Promise.all([loadCatalog(false), loadInstalled()]);
         renderAll();
         await updateAllButton();
     } catch (e) {
-        showStatus('Erro: ' + (e?.message || e));
+        showStatus('Error: ' + (e?.message || e));
     }
 }
 
@@ -306,11 +306,11 @@ async function saveToken() {
     const token = dom.githubTokenInput.value;
     try {
         await call('save_github_token', { token });
-        showStatus('Token salvo. Atualizando catálogo...');
+        showStatus('Token saved. Refreshing catalog...');
         await Promise.all([loadCatalog(true), loadInstalled()]);
         renderAll();
     } catch (e) {
-        showStatus('Erro ao salvar token: ' + (e?.message || e));
+        showStatus('Failed to save token: ' + (e?.message || e));
     }
 }
 
