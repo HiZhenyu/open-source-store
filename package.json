@@ -1,7 +1,26 @@
 {
   "name": "open-source-store",
   "version": "0.1.3",
-  "description": "A store for open source applications - Rust (Tauri 2.0) backend",
+  "description": "Open-source cross-platform app store built directly on GitHub Releases with a 100% Rust (Tauri 2.0) backend",
+  "homepage": "https://marlonferreira1800-hue.github.io/open-source-store/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/marlonferreira1800-hue/open-source-store.git"
+  },
+  "bugs": {
+    "url": "https://github.com/marlonferreira1800-hue/open-source-store/issues"
+  },
+  "license": "MIT",
+  "keywords": [
+    "open-source",
+    "app-store",
+    "foss",
+    "github-releases",
+    "tauri",
+    "rust",
+    "package-manager",
+    "desktop-app"
+  ],
   "type": "module",
   "scripts": {
     "dev": "vite",
