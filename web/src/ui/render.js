@@ -1,5 +1,17 @@
-import { esc, formatBytes, formatDate, safeUrl } from '../utils/format.js';
+import { esc, formatBytes, formatDate, formatRelativeAge, getReleaseAgeDays, safeUrl } from '../utils/format.js';
 import { getFilteredApps, getInstalledList, state } from '../state/store.js';
+import curationPolicy from '../../../data/curation-policy.json' with { type: 'json' };
+
+const MAX_INACTIVE_RELEASE_DAYS = Number(curationPolicy.thresholds.curated.max_inactive_release_days);
+
+function getReleaseStatus(app) {
+    const ageDays = getReleaseAgeDays(app.published_at);
+    const isStale = ageDays !== null && ageDays > MAX_INACTIVE_RELEASE_DAYS;
+    const label = ageDays !== null
+        ? `${formatDate(app.published_at)} (${formatRelativeAge(app.published_at)})`
+        : '-';
+    return { ageDays, isStale, label };
+}
 
 const DEFAULT_ICON = 'assets/icons/app_default.png';
 
@@ -52,11 +64,21 @@ function appCardHtml(app) {
         ? '<span class="status-pill status-pill--update">UPDATE AVAILABLE</span>'
         : (!app.installed ? '<span class="status-pill status-pill--available">READY TO INSTALL</span>' : '');
 
+    const releaseStatus = getReleaseStatus(app);
+    const stalePillHtml = releaseStatus.isStale
+        ? '<span class="status-pill status-pill--stale">STALE RELEASE</span>'
+        : '';
+    const statusPillsHtml = (statusPillHtml || stalePillHtml)
+        ? `<div class="status-pills">${statusPillHtml}${stalePillHtml}</div>`
+        : '';
+
     const sizeLine = app.size_bytes > 0
         ? `<div class="app-meta-line">Download size: <span class="app-meta-val">${esc(formatBytes(app.size_bytes))}</span></div>`
         : '';
 
-    const updatedLine = `<div class="app-meta-line">Last updated: <span class="app-meta-val">${esc(formatDate(app.pushed_at || app.published_at))}</span></div>`;
+    const updatedLine = releaseStatus.ageDays !== null
+        ? `<div class="app-meta-line">Released: <span class="app-meta-val">${esc(releaseStatus.label)}</span></div>`
+        : `<div class="app-meta-line">Last activity: <span class="app-meta-val">${esc(formatDate(app.pushed_at))}</span></div>`;
 
     let primaryActionsHtml;
     if (isDl) {
@@ -101,7 +123,7 @@ function appCardHtml(app) {
                     <div class="app-subtitle">${esc(app.tagline || '')}</div>
                 </div>
             </div>
-            ${statusPillHtml}
+            ${statusPillsHtml}
             <div class="app-meta-block">
                 ${sizeLine}
                 <p class="app-desc">${esc(app.description || app.tagline || '')}</p>
@@ -174,6 +196,11 @@ export function renderAppDetail(app) {
         ? `<div class="security-warning">&#9888; ${app.warnings.map(w => esc(warningLabels[w] || w)).join(' ')}</div>`
         : '';
 
+    const releaseStatus = getReleaseStatus(app);
+    const staleDetailBadge = releaseStatus.isStale
+        ? ' <span class="status-pill status-pill--stale status-pill--compact">STALE</span>'
+        : '';
+
     dom.appDetailContent.innerHTML = `
         <div class="app-detail-header">
             <img src="${esc(safeUrl(app.icon_url) || DEFAULT_ICON)}" alt="${esc(app.name)}" class="app-detail-icon" data-fallback="${DEFAULT_ICON}" />
@@ -188,6 +215,7 @@ export function renderAppDetail(app) {
                     <div class="meta-item"><span class="meta-label">Integrity</span><span class="meta-value">${app.sha256 ? 'SHA-256 OK' : ((app.security_flags || []).includes('sha256-verified') ? 'Release checksum' : 'Not provided')}</span></div>
                     <div class="meta-item"><span class="meta-label">Author</span><span class="meta-value">${esc(app.author)}</span></div>
                     <div class="meta-item"><span class="meta-label">&#9733; Stars</span><span class="meta-value">${(app.stars || 0).toLocaleString('en-US')}</span></div>
+                    <div class="meta-item"><span class="meta-label">Latest Release</span><span class="meta-value">${esc(releaseStatus.label)}${staleDetailBadge}</span></div>
                     <div class="meta-item"><span class="meta-label">Last Activity</span><span class="meta-value">${app.pushed_at ? esc(app.pushed_at.slice(0, 10)) : '-'}</span></div>
                     <div class="meta-item"><span class="meta-label">Category</span><span class="meta-value">${esc(app.category)}</span></div>
                 </div>

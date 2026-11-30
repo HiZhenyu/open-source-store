@@ -32,3 +32,21 @@ export function formatDate(isoString) {
     if (Number.isNaN(d.getTime())) return isoString.slice(0, 10);
     return `${MONTHS_EN[d.getUTCMonth()]} ${d.getUTCDate()}, ${d.getUTCFullYear()}`;
 }
+
+export function getReleaseAgeDays(isoString, nowMs = Date.now()) {
+    if (!isoString || typeof isoString !== 'string') return null;
+    const trimmed = isoString.trim();
+    if (!trimmed) return null;
+    const parsed = Date.parse(trimmed);
+    if (Number.isNaN(parsed)) return null;
+    return Math.max(0, Math.floor((nowMs - parsed) / 86_400_000));
+}
+
+export function formatRelativeAge(isoString, nowMs = Date.now()) {
+    const days = getReleaseAgeDays(isoString, nowMs);
+    if (days === null) return '-';
+    if (days === 0) return 'today';
+    if (days < 30) return `${days}d ago`;
+    if (days < 365) return `${Math.floor(days / 30)}mo ago`;
+    return `${Math.floor(days / 365)}y ago`;
+}

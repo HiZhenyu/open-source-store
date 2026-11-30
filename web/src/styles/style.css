@@ -671,6 +671,13 @@ body {
 }
 
 /* Status Pills */
+.status-pills {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+}
+
 .status-pill {
     display: inline-flex;
     align-items: center;
@@ -695,6 +702,19 @@ body {
     color: var(--accent-blue);
     background-color: rgba(59, 130, 246, 0.1);
     border-color: rgba(59, 130, 246, 0.35);
+}
+
+.status-pill--stale {
+    color: var(--accent-red);
+    background-color: rgba(239, 68, 68, 0.1);
+    border-color: rgba(239, 68, 68, 0.35);
+}
+
+.status-pill--compact {
+    margin-left: 4px;
+    padding: 1px 5px;
+    font-size: 9px;
+    vertical-align: middle;
 }
 
 /* Card Description & Meta Block */
@@ -804,7 +824,7 @@ body {
     height: 40px;
 }
 
-.apps-grid.apps-grid--list .status-pill {
+.apps-grid.apps-grid--list .status-pills {
     order: 3;
     align-self: center;
 }
