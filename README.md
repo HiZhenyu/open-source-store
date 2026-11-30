@@ -194,7 +194,7 @@ cargo test
 ## Documentation & Contributing
 
 - Technical architecture: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md)
-- Contributing guide: [`CONTRIBUTING.md`](CONTRIBUTING.md)
+- Contributing guide: [`CONTRIBUTING.md`](CONTRIBUTING.md) · [Português (BR)](CONTRIBUTING.pt-BR.md)
 - Suggest a new app: [Open an app suggestion](https://github.com/marlonferreira1800-hue/open-source-store/issues/new?template=suggest_app.yml)
 - License: [MIT](LICENSE)
 

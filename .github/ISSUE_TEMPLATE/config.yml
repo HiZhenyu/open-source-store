@@ -1,14 +1,14 @@
 blank_issues_enabled: true
 contact_links:
-  - name: Perguntas, dúvidas e ideias (Discussions)
+  - name: Questions, ideas & feedback (Discussions)
     url: https://github.com/marlonferreira1800-hue/open-source-store/discussions
-    about: Use o Discussions para Q&A, ideias e mostrar seu uso do app
-  - name: Versão web no navegador (GitHub Pages)
+    about: Use Discussions for Q&A, ideas, and showcasing how you use OpenStore
+  - name: Web demo in your browser (GitHub Pages)
     url: https://marlonferreira1800-hue.github.io/open-source-store/
-    about: Teste a loja sem instalar nada, direto no navegador
-  - name: Baixar o app desktop (Releases)
+    about: Try the store directly in your browser with zero installation
+  - name: Download the desktop app (Releases)
     url: https://github.com/marlonferreira1800-hue/open-source-store/releases/latest
-    about: Instaladores para Windows, Linux e macOS
-  - name: Reportar vulnerabilidade (privado)
+    about: Native installers for Windows, Linux, and macOS
+  - name: Report a security vulnerability (private)
     url: https://github.com/marlonferreira1800-hue/open-source-store/security/advisories/new
-    about: Reporte problemas de segurança de forma privada, não em issue pública
+    about: Please report security issues privately rather than opening a public issue
