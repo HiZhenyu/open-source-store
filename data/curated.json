@@ -202,5 +202,12 @@
   "storytold/craft-anything",
   "storytold/anicraft",
   "storytold/cadcraft",
-  "storytold/deckcraft"
+  "storytold/deckcraft",
+  "neovide/neovide",
+  "nushell/nushell",
+  "gitui-org/gitui",
+  "Orange-OpenSource/hurl",
+  "siyuan-note/siyuan",
+  "zellij-org/zellij",
+  "WinMerge/winmerge"
 ]

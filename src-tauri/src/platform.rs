@@ -146,6 +146,9 @@ fn is_other_platform(n: &str, current_os: &str) -> bool {
 /// Maior = mais compatível. 0 = incompatível ou inseguro.
 fn asset_score(asset_name: &str) -> u32 {
     let n = asset_name.to_lowercase();
+    if n == "sha256sums" || n == "sha512sums" || n == "md5sums" {
+        return 0;
+    }
     if BLOCKED_ASSET_EXTENSIONS.iter().any(|ext| n.ends_with(ext)) {
         return 0;
     }
@@ -357,6 +360,7 @@ mod tests {
             asset("setup.sh"),
             asset("app-windows-x64.exe.sha256"),
             asset("Rancher.Desktop.Setup.1.25.0.msi.sha512sum"),
+            asset("SHA256SUMS"),
             asset("app-release.apk"),
             asset("app-source-code.zip"),
         ];
