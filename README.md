@@ -147,7 +147,7 @@ open-source-store/
 
 ## Running Locally
 
-Prerequisites: **Rust** (stable `>= 1.77`), **Node.js** (`18+`), and the [Tauri 2.0 system prerequisites](https://v2.tauri.app/start/prerequisites/).
+Prerequisites: **Rust** (stable `>= 1.77`), **Node.js** (`20.19+` or `22+`), and the [Tauri 2.0 system prerequisites](https://v2.tauri.app/start/prerequisites/).
 
 ```bash
 npm install
