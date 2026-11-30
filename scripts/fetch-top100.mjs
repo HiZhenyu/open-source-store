@@ -53,7 +53,7 @@ const FLAGSHIP_SEEDS = [
   'usebruno/bruno', 'Kong/insomnia', 'mountain-loop/yaak', 'mockoon/mockoon',
   'hoppscotch/hoppscotch', 'altair-graphql/altair', 'emqx/MQTTX', 'thomasnordquist/MQTT-Explorer',
   'git-ecosystem/git-credential-manager', 'jesseduffield/lazygit', 'gitbutlerapp/gitbutler',
-  'extrawurst/gitui', 'jesseduffield/lazydocker', 'rancher-sandbox/rancher-desktop', 'derailed/k9s', 'cli/cli',
+  'gitui-org/gitui', 'jesseduffield/lazydocker', 'rancher-sandbox/rancher-desktop', 'derailed/k9s', 'cli/cli',
   'BurntSushi/ripgrep', 'sharkdp/bat', 'sharkdp/fd', 'sharkdp/hyperfine',
   'junegunn/fzf', 'starship/starship', 'atuinsh/atuin', 'astral-sh/uv', 'astral-sh/ruff',
   'oven-sh/bun', 'denoland/deno', 'jqlang/jq', 'mikefarah/yq', 'casey/just',
@@ -62,7 +62,7 @@ const FLAGSHIP_SEEDS = [
   'tiny-rdm/TinyRDM', 'qishibo/AnotherRedisDesktopManager', 'hackjutsu/Lepton',
   'massCodeIO/massCode', 'WerWolv/ImHex', 'rizinorg/cutter', 'NationalSecurityAgency/ghidra',
   'x64dbg/x64dbg', 'dnSpyEx/dnSpy', 'skylot/jadx', 'jindrapetrik/jpexs-decompiler',
-  'WinMerge/winmerge', 'arduino/arduino-ide', 'serial-studio/Serial-Studio',
+  'WinMerge/winmerge', 'neovide/neovide', 'nushell/nushell', 'Orange-OpenSource/hurl', 'zellij-org/zellij', 'arduino/arduino-ide', 'serial-studio/Serial-Studio',
   'mitmproxy/mitmproxy', 'caddyserver/caddy', 'goreleaser/goreleaser',
   // Utilities & System
   'microsoft/PowerToys', 'files-community/Files', 'Flow-Launcher/Flow.Launcher',
@@ -227,6 +227,7 @@ function hasMacMarker(n) {
 
 function isNonDesktopOrIgnoredAsset(name) {
   const n = name.toLowerCase();
+  if (/^(?:sha256|sha512|sha1|md5)?sums?(?:\.txt)?$/i.test(n)) return true;
   if (policy.dangerous_asset_extensions.some(ext => n.endsWith(ext))) return true;
   if (META_EXT_RE.test(n)) return true;
   if (n.endsWith('.gz') && !n.endsWith('.tar.gz')) return true;
@@ -953,7 +954,7 @@ function isWindowsX64Compatible(name) {
   return n.endsWith('.msi') || n.endsWith('.exe') || (hasWinMarker(n) && n.endsWith('.zip'));
 }
 
-async function evaluateCandidate(fullName, prefetchedRepo = null) {
+export async function evaluateCandidate(fullName, prefetchedRepo = null) {
   const override = (policy.manual_allowlist_overrides || []).find(
     o => o.id?.toLowerCase() === fullName.toLowerCase(),
   );
@@ -987,7 +988,7 @@ async function evaluateCandidate(fullName, prefetchedRepo = null) {
   }
 
   // Portão 1/2/4: histórico de releases e instaladores reais
-  const releases = await ghFetch(`https://api.github.com/repos/${repo.full_name}/releases?per_page=10`, true);
+  const releases = await ghFetch(`https://api.github.com/repos/${repo.full_name}/releases?per_page=30`, true);
   if (!Array.isArray(releases)) {
     return { ok: false, id: repo.full_name, reason: 'no_releases_endpoint' };
   }
@@ -1347,7 +1348,9 @@ async function main() {
   });
 }
 
-main().catch(e => {
-  console.error(e);
-  process.exit(1);
-});
+if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  main().catch(e => {
+    console.error(e);
+    process.exit(1);
+  });
+}

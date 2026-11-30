@@ -30598,5 +30598,882 @@
         }
       ]
     }
+  },
+  {
+    "category": "Development",
+    "trust_score": 77,
+    "security_flags": [
+      "osi-license",
+      "sha256-verified",
+      "verified-org",
+      "mature-repo"
+    ],
+    "repo": {
+      "full_name": "neovide/neovide",
+      "name": "neovide",
+      "description": "No Nonsense Neovim Client in Rust",
+      "html_url": "https://github.com/neovide/neovide",
+      "homepage": "https://neovide.dev",
+      "stargazers_count": 15314,
+      "pushed_at": "2026-11-29T05:32:48Z",
+      "created_at": "2019-12-06T20:51:39Z",
+      "fork": false,
+      "archived": false,
+      "disabled": false,
+      "topics": [
+        "gpu",
+        "neovim",
+        "neovim-guis",
+        "rust",
+        "skia"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
+      "owner": {
+        "login": "neovide",
+        "avatar_url": "https://avatars.githubusercontent.com/u/88021264?v=4"
+      }
+    },
+    "release": {
+      "tag_name": "0.17.5",
+      "name": "0.17.5",
+      "body": "<h2 align=\"center\">What's Changed</h2>\r\n\r\n<p align=\"center\">The switcher has now an opt-in <a href=\"https://neovide.dev/configuration.html#macos-multi-window-editors\" target=\"_blank\">liquid glass</a> effect on macOS to follow the transparency/blur appearance besides the standard one.</p>\r\n\r\n<div align=\"center\">\r\n    <video src=\"https://github.com/user-attachments/assets/a4cc4b95-7397-4363-b1d9-f994fca096e6\" width=\"600\" controls></video>\r\n</div>\r\n\r\n\r\n\r\n\r\n* ci: installing LLVM 22 as a temporary wo",
+      "html_url": "https://github.com/neovide/neovide/releases/tag/0.17.5",
+      "published_at": "2026-11-28T12:36:07Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "Neovide-x86_64-apple-darwin.dmg",
+          "browser_download_url": "https://github.com/neovide/neovide/releases/download/0.17.5/Neovide-x86_64-apple-darwin.dmg",
+          "size": 12800539,
+          "download_count": 159,
+          "digest": "sha256:25492df98348609093269b1999d5993f25a05b8815cd2ed6a313733e36185be9"
+        },
+        {
+          "name": "Neovide-aarch64-apple-darwin.dmg",
+          "browser_download_url": "https://github.com/neovide/neovide/releases/download/0.17.5/Neovide-aarch64-apple-darwin.dmg",
+          "size": 12357734,
+          "download_count": 1366,
+          "digest": "sha256:290dc7c4a8f4c0d9acf5846b4c63ad9ab088d8619ff3cf09484156f0424710ef"
+        },
+        {
+          "name": "neovide.msi",
+          "browser_download_url": "https://github.com/neovide/neovide/releases/download/0.17.5/neovide.msi",
+          "size": 13066240,
+          "download_count": 692,
+          "digest": "sha256:5a96379380603a3a72c9115189f84498e10356056f280b9aa5ec7eb527296533"
+        },
+        {
+          "name": "neovide.AppImage",
+          "browser_download_url": "https://github.com/neovide/neovide/releases/download/0.17.5/neovide.AppImage",
+          "size": 13511160,
+          "download_count": 100,
+          "digest": "sha256:972d14cebf7560c3473eae94c1f6ec6d01a5d7dfc4b0e5b2aa15bd70ce14eb6b"
+        },
+        {
+          "name": "neovide-windows-x86_64.zip",
+          "browser_download_url": "https://github.com/neovide/neovide/releases/download/0.17.5/neovide-windows-x86_64.zip",
+          "size": 12733283,
+          "download_count": 616,
+          "digest": "sha256:d9a62ffcf17580e254d889a7b188d7dc7df29370b6b5d995a9b780f9332f563d"
+        },
+        {
+          "name": "neovide-linux-x86_64.tar.gz",
+          "browser_download_url": "https://github.com/neovide/neovide/releases/download/0.17.5/neovide-linux-x86_64.tar.gz",
+          "size": 13501197,
+          "download_count": 49,
+          "digest": "sha256:f6a941d88979a84890a2b39a6877437b232ee80d2fccc51ae4f78f1c9cdc6c24"
+        }
+      ]
+    }
+  },
+  {
+    "category": "Other",
+    "trust_score": 88,
+    "security_flags": [
+      "osi-license",
+      "sha256-verified",
+      "verified-org",
+      "mature-repo"
+    ],
+    "repo": {
+      "full_name": "nushell/nushell",
+      "name": "nushell",
+      "description": "A new type of shell",
+      "html_url": "https://github.com/nushell/nushell",
+      "homepage": "https://www.nushell.sh/",
+      "stargazers_count": 41199,
+      "pushed_at": "2026-11-29T21:56:58Z",
+      "created_at": "2019-05-10T16:59:42Z",
+      "fork": false,
+      "archived": false,
+      "disabled": false,
+      "topics": [
+        "nushell",
+        "rust",
+        "shell"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
+      "owner": {
+        "login": "nushell",
+        "avatar_url": "https://avatars.githubusercontent.com/u/50749515?v=4"
+      }
+    },
+    "release": {
+      "tag_name": "0.117.0",
+      "name": "0.117.0",
+      "body": "This is the 0.117.0 release of Nushell. You can learn more about this release here: https://www.nushell.sh/blog/2026-11-09-nushell_v0_117_0.html\r\n\r\nFor convenience, we are providing full builds for Windows, Linux, and macOS. Be sure you have the requirements to enable all capabilities: https://www.nushell.sh/book/installation.html#dependencies\r\n\r\nThis release was made possible by PR contributions from @4RH1T3CT0R7, @aakarshitv, @Adnan-Husayn, @akasakariko, @akshitj11, @app/dependabot, @armadaval",
+      "html_url": "https://github.com/nushell/nushell/releases/tag/0.117.0",
+      "published_at": "2026-11-10T00:39:45Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "nu-0.117.0-x86_64-pc-windows-msvc.msi",
+          "browser_download_url": "https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-x86_64-pc-windows-msvc.msi",
+          "size": 45838336,
+          "download_count": 7924,
+          "digest": "sha256:2a015a43e8c3aac5de5d0428b2cbe435e931fcb8d8916be89c6b9bc6c0b11483"
+        },
+        {
+          "name": "nu-0.117.0-aarch64-pc-windows-msvc.msi",
+          "browser_download_url": "https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-aarch64-pc-windows-msvc.msi",
+          "size": 40210432,
+          "download_count": 446,
+          "digest": "sha256:2459fb10d2c04aabfc10e6d7ccb322f44e3a857886e4454f6ef71aa1fd4c4d61"
+        },
+        {
+          "name": "nu-0.117.0-x86_64-unknown-linux-gnu.tar.gz",
+          "browser_download_url": "https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-x86_64-unknown-linux-gnu.tar.gz",
+          "size": 76869119,
+          "download_count": 160330,
+          "digest": "sha256:33b907da92b0e80bd10fea9fa0e8a1624cabfebd89ee2568e365da3c492ffc68"
+        },
+        {
+          "name": "nu-0.117.0-x86_64-pc-windows-msvc.zip",
+          "browser_download_url": "https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-x86_64-pc-windows-msvc.zip",
+          "size": 60133169,
+          "download_count": 15868,
+          "digest": "sha256:8a135f25d3f22f1542107eb117e94628af35ce65402cbc098bfb26914227d3b2"
+        },
+        {
+          "name": "nu-0.117.0-x86_64-unknown-linux-musl.tar.gz",
+          "browser_download_url": "https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-x86_64-unknown-linux-musl.tar.gz",
+          "size": 92840506,
+          "download_count": 10365,
+          "digest": "sha256:2b808786d44af41170a29f8b9a15b5113bb6ea5dda9221098eca932f8a149924"
+        },
+        {
+          "name": "nu-0.117.0-aarch64-unknown-linux-musl.tar.gz",
+          "browser_download_url": "https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-aarch64-unknown-linux-musl.tar.gz",
+          "size": 88170416,
+          "download_count": 3920,
+          "digest": "sha256:19966b94ae19f52e2cf0402cb99844ddfa06e2361cf6c77b1b2e29abd17e9188"
+        },
+        {
+          "name": "nu-0.117.0-aarch64-unknown-linux-gnu.tar.gz",
+          "browser_download_url": "https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-aarch64-unknown-linux-gnu.tar.gz",
+          "size": 88433838,
+          "download_count": 2550,
+          "digest": "sha256:e1a4ff6baa2d7976bb51eccfd44295a871cdd0bc69890a5e9b3b83a0abd9acb1"
+        },
+        {
+          "name": "nu-0.117.0-aarch64-pc-windows-msvc.zip",
+          "browser_download_url": "https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-aarch64-pc-windows-msvc.zip",
+          "size": 53628310,
+          "download_count": 239,
+          "digest": "sha256:68f4188b0ddb883ec17d9265909e18c4cc551bbd6b61c82fa6c5c641afc3198f"
+        },
+        {
+          "name": "nu-0.117.0-x86_64-apple-darwin.tar.gz",
+          "browser_download_url": "https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-x86_64-apple-darwin.tar.gz",
+          "size": 76431535,
+          "download_count": 408,
+          "digest": "sha256:f44a99227d1fd19d7da9b4a60adbe32bf45700dc25f1a3cb08e4979dee0c1b2f"
+        },
+        {
+          "name": "nu-0.117.0-loongarch64-unknown-linux-gnu.tar.gz",
+          "browser_download_url": "https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-loongarch64-unknown-linux-gnu.tar.gz",
+          "size": 78372336,
+          "download_count": 48,
+          "digest": "sha256:6929e2583a5aebaa9db7aca8d681501bd6af8af768f6cedd1a1c8e18fc641f5a"
+        },
+        {
+          "name": "nu-0.117.0-loongarch64-unknown-linux-musl.tar.gz",
+          "browser_download_url": "https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-loongarch64-unknown-linux-musl.tar.gz",
+          "size": 74481388,
+          "download_count": 44,
+          "digest": "sha256:1d52ba4304eb57bc8f9f52e6b529a4d80d88e550cb34f7b859648d5074ae5607"
+        },
+        {
+          "name": "nu-0.117.0-aarch64-apple-darwin.tar.gz",
+          "browser_download_url": "https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-aarch64-apple-darwin.tar.gz",
+          "size": 73943193,
+          "download_count": 17303,
+          "digest": "sha256:1d0e642ef3bff22113a82749a0fa24a0126f4fea0db46a5909e56e94a4b57527"
+        },
+        {
+          "name": "nu-0.117.0-armv7-unknown-linux-musleabihf.tar.gz",
+          "browser_download_url": "https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-armv7-unknown-linux-musleabihf.tar.gz",
+          "size": 87974521,
+          "download_count": 150,
+          "digest": "sha256:a0a3706dbf31e2f42c0b6ca7d5e73f671f42cdaf6ef56eaf30779ee3d6770c47"
+        },
+        {
+          "name": "nu-0.117.0-armv7-unknown-linux-gnueabihf.tar.gz",
+          "browser_download_url": "https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-armv7-unknown-linux-gnueabihf.tar.gz",
+          "size": 86992210,
+          "download_count": 102,
+          "digest": "sha256:b60d26660a82e88c66f9cca1a7c39be90ba337245f83759dbf876734c7517795"
+        },
+        {
+          "name": "nu-0.117.0-riscv64gc-unknown-linux-gnu.tar.gz",
+          "browser_download_url": "https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-riscv64gc-unknown-linux-gnu.tar.gz",
+          "size": 92008794,
+          "download_count": 55,
+          "digest": "sha256:0fbf1053cc9d9e7563f46b2c871531280bc977214dc9164457fadc2de6cd0ba5"
+        }
+      ]
+    }
+  },
+  {
+    "category": "Development",
+    "trust_score": 72,
+    "security_flags": [
+      "osi-license",
+      "sha256-verified",
+      "verified-org",
+      "mature-repo"
+    ],
+    "repo": {
+      "full_name": "gitui-org/gitui",
+      "name": "gitui",
+      "description": "Blazing 💥 fast terminal-ui for git written in rust 🦀",
+      "html_url": "https://github.com/gitui-org/gitui",
+      "homepage": null,
+      "stargazers_count": 22700,
+      "pushed_at": "2026-10-06T07:08:04Z",
+      "created_at": "2020-03-16T14:38:01Z",
+      "fork": false,
+      "archived": false,
+      "disabled": false,
+      "topics": [
+        "async",
+        "bash",
+        "command-line-interface",
+        "command-line-tool",
+        "git",
+        "hacktoberfest",
+        "rust",
+        "terminal",
+        "tui"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
+      "owner": {
+        "login": "gitui-org",
+        "avatar_url": "https://avatars.githubusercontent.com/u/200196069?v=4"
+      }
+    },
+    "release": {
+      "tag_name": "v0.28.1",
+      "name": "v0.28.1",
+      "body": "### Changed\n* support proper pre-push hook ([#2809](https://github.com/gitui-org/gitui/issues/2809))\n* improve `gitui --version` message [[@hlsxx](https://github.com/hlsxx)] ([#2838](https://github.com/gitui-org/gitui/issues/2838))\n* rust msrv bumped to `1.88`\n\n### Fixed\n* fix extremely slow status loading in large repositories by replacing time-based cache invalidation with generation counter [[@DannyStoll1](https://github.com/DannyStoll1)] ([#2823](https://github.com/gitui-org/gitui/issues/282",
+      "html_url": "https://github.com/gitui-org/gitui/releases/tag/v0.28.1",
+      "published_at": "2026-03-24T23:26:28Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "gitui-win.msi",
+          "browser_download_url": "https://github.com/gitui-org/gitui/releases/download/v0.28.1/gitui-win.msi",
+          "size": 6213632,
+          "download_count": 8093,
+          "digest": "sha256:6b720d82c4afaeb5ed07eb5b99c4e89868b5df59530528cb873cf1a8d2d598e3"
+        },
+        {
+          "name": "gitui-linux-x86_64.tar.gz",
+          "browser_download_url": "https://github.com/gitui-org/gitui/releases/download/v0.28.1/gitui-linux-x86_64.tar.gz",
+          "size": 6840775,
+          "download_count": 37778,
+          "digest": "sha256:f6149b9ae203397158b0c89c13cfde718e7121d3d3cd2ebc597f93d6628d9b5b"
+        },
+        {
+          "name": "gitui-linux-aarch64.tar.gz",
+          "browser_download_url": "https://github.com/gitui-org/gitui/releases/download/v0.28.1/gitui-linux-aarch64.tar.gz",
+          "size": 6987794,
+          "download_count": 5216,
+          "digest": "sha256:2a640da05b73e9152a7bf92bfd7c23acd9d60438f4f2cabb62357014a5fd7c28"
+        },
+        {
+          "name": "gitui-linux-arm.tar.gz",
+          "browser_download_url": "https://github.com/gitui-org/gitui/releases/download/v0.28.1/gitui-linux-arm.tar.gz",
+          "size": 6148015,
+          "download_count": 494,
+          "digest": "sha256:8ab9ba5930c45325de22ec0947f1a50ebd4a0701ee0079a24b57dba2696b514a"
+        },
+        {
+          "name": "gitui-mac.tar.gz",
+          "browser_download_url": "https://github.com/gitui-org/gitui/releases/download/v0.28.1/gitui-mac.tar.gz",
+          "size": 6023751,
+          "download_count": 8963,
+          "digest": "sha256:3b519a593383841289361bacf579d4a222169aa7ebbdeae6cc449d488d8bb967"
+        },
+        {
+          "name": "gitui-linux-armv7.tar.gz",
+          "browser_download_url": "https://github.com/gitui-org/gitui/releases/download/v0.28.1/gitui-linux-armv7.tar.gz",
+          "size": 6110712,
+          "download_count": 462,
+          "digest": "sha256:8e0eb3d2f14946a11d76b752b1d9a78519d5e2b7abd8dac171bf6a05d05ace5a"
+        },
+        {
+          "name": "gitui-mac-x86.tar.gz",
+          "browser_download_url": "https://github.com/gitui-org/gitui/releases/download/v0.28.1/gitui-mac-x86.tar.gz",
+          "size": 5823957,
+          "download_count": 1463,
+          "digest": "sha256:27e2f558ca7ebbc7b5fc4c1f61285355d2ea4735610e906579e5b3c8736e7685"
+        },
+        {
+          "name": "gitui-win.tar.gz",
+          "browser_download_url": "https://github.com/gitui-org/gitui/releases/download/v0.28.1/gitui-win.tar.gz",
+          "size": 4757777,
+          "download_count": 7178,
+          "digest": "sha256:fab116ccdf9ae4e17378db912d76cc26e60aefd2226f44e665120dea166867e4"
+        }
+      ]
+    }
+  },
+  {
+    "category": "Development",
+    "trust_score": 85,
+    "security_flags": [
+      "osi-license",
+      "sha256-verified",
+      "verified-org",
+      "mature-repo"
+    ],
+    "repo": {
+      "full_name": "Orange-OpenSource/hurl",
+      "name": "hurl",
+      "description": "Hurl, run and test HTTP requests with plain text.",
+      "html_url": "https://github.com/Orange-OpenSource/hurl",
+      "homepage": "https://hurl.dev",
+      "stargazers_count": 19408,
+      "pushed_at": "2026-11-30T15:27:56Z",
+      "created_at": "2020-08-25T14:50:56Z",
+      "fork": false,
+      "archived": false,
+      "disabled": false,
+      "topics": [
+        "api-testing",
+        "cli",
+        "curl",
+        "http",
+        "http-client",
+        "integration-testing",
+        "testing",
+        "testing-tools"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
+      "owner": {
+        "login": "Orange-OpenSource",
+        "avatar_url": "https://avatars.githubusercontent.com/u/1506386?v=4"
+      }
+    },
+    "release": {
+      "tag_name": "8.1.0",
+      "name": "8.1.0",
+      "body": "[8.1.0 (2026-10-27)](https://github.com/Orange-OpenSource/hurl/blob/master/CHANGELOG.md#8.1.0)\r\n========================================================================================================================\r\n\r\nThanks to\r\n[@BillyLiou](https://github.com/BillyLiou),\r\n[@Thomasdezeeuw](https://github.com/Thomasdezeeuw),\r\n[@eyupcanakman](https://github.com/eyupcanakman),\r\n[@fubar-coder](https://github.com/fubar-coder),\r\n[@ptwales](https://github.com/ptwales),\r\n[@jgarte](https://github.com/j",
+      "html_url": "https://github.com/Orange-OpenSource/hurl/releases/tag/8.1.0",
+      "published_at": "2026-10-28T12:39:02Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "hurl-8.1.0-x86_64-pc-windows-msvc-installer.exe",
+          "browser_download_url": "https://github.com/Orange-OpenSource/hurl/releases/download/8.1.0/hurl-8.1.0-x86_64-pc-windows-msvc-installer.exe",
+          "size": 5087389,
+          "download_count": 905,
+          "digest": "sha256:dda1cb944b0e25692db33ff20389a6adc6488d0ce2a64356a14d4badc5881c30"
+        },
+        {
+          "name": "hurl_8.1.0_amd64.deb",
+          "browser_download_url": "https://github.com/Orange-OpenSource/hurl/releases/download/8.1.0/hurl_8.1.0_amd64.deb",
+          "size": 2127060,
+          "download_count": 6710,
+          "digest": "sha256:c56222c8923d3940533ac3d7085f66cb6fa6c05639f33aaeef8d857ab70622f9"
+        },
+        {
+          "name": "hurl_8.1.0_arm64.deb",
+          "browser_download_url": "https://github.com/Orange-OpenSource/hurl/releases/download/8.1.0/hurl_8.1.0_arm64.deb",
+          "size": 2014052,
+          "download_count": 304,
+          "digest": "sha256:74dce80fd6d9d6a8f70ec4af963c811184d35232798e1fe263897ecc4cf061dc"
+        },
+        {
+          "name": "hurl-8.1.0-x86_64-unknown-linux-gnu.tar.gz",
+          "browser_download_url": "https://github.com/Orange-OpenSource/hurl/releases/download/8.1.0/hurl-8.1.0-x86_64-unknown-linux-gnu.tar.gz",
+          "size": 3313040,
+          "download_count": 23785,
+          "digest": "sha256:b497e7ab328100c507f1f3323ebe7cc5990d831ae4f9473b74d40b02971da4ca"
+        },
+        {
+          "name": "hurl-8.1.0-x86_64-pc-windows-msvc.zip",
+          "browser_download_url": "https://github.com/Orange-OpenSource/hurl/releases/download/8.1.0/hurl-8.1.0-x86_64-pc-windows-msvc.zip",
+          "size": 5039487,
+          "download_count": 1550,
+          "digest": "sha256:dd4eb70d966f37f872d5df9be3926ea18d97e9a93f216cd0875bf0db447d7798"
+        },
+        {
+          "name": "hurl-8.1.0-aarch64-unknown-linux-gnu.tar.gz",
+          "browser_download_url": "https://github.com/Orange-OpenSource/hurl/releases/download/8.1.0/hurl-8.1.0-aarch64-unknown-linux-gnu.tar.gz",
+          "size": 3097315,
+          "download_count": 1576,
+          "digest": "sha256:33c39409d4a24febb91d3766d3a5cb4074b7b86ad89d612f26fa35ab5e8cec79"
+        },
+        {
+          "name": "hurl-8.1.0-x86_64-apple-darwin.tar.gz",
+          "browser_download_url": "https://github.com/Orange-OpenSource/hurl/releases/download/8.1.0/hurl-8.1.0-x86_64-apple-darwin.tar.gz",
+          "size": 3155228,
+          "download_count": 231,
+          "digest": "sha256:54b1101ab2a8912b9ec5730981ed59900dc4d9de3cdd8bdd2d457df5258b961e"
+        },
+        {
+          "name": "hurl-8.1.0-aarch64-apple-darwin.tar.gz",
+          "browser_download_url": "https://github.com/Orange-OpenSource/hurl/releases/download/8.1.0/hurl-8.1.0-aarch64-apple-darwin.tar.gz",
+          "size": 2874067,
+          "download_count": 1151,
+          "digest": "sha256:f5c6bf73172779e9d22b87249727d1c0ac232137f07df0c7d73b3ec4bcaa9f3b"
+        }
+      ]
+    }
+  },
+  {
+    "category": "Office",
+    "trust_score": 86,
+    "security_flags": [
+      "osi-license",
+      "sha256-verified",
+      "verified-org",
+      "mature-repo"
+    ],
+    "repo": {
+      "full_name": "siyuan-note/siyuan",
+      "name": "siyuan",
+      "description": "An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作",
+      "html_url": "https://github.com/siyuan-note/siyuan",
+      "homepage": "https://b3log.org/siyuan",
+      "stargazers_count": 47474,
+      "pushed_at": "2026-11-30T11:32:56Z",
+      "created_at": "2020-08-30T09:21:35Z",
+      "fork": false,
+      "archived": false,
+      "disabled": false,
+      "topics": [
+        "agentic-ai",
+        "ai-agent",
+        "knowledge-base",
+        "local-first",
+        "markdown",
+        "mcp",
+        "mindmap",
+        "note-taking",
+        "self-hosted",
+        "siyuan",
+        "workspace"
+      ],
+      "license": {
+        "spdx_id": "AGPL-3.0",
+        "name": "GNU Affero General Public License v3.0"
+      },
+      "owner": {
+        "login": "siyuan-note",
+        "avatar_url": "https://avatars.githubusercontent.com/u/70468694?v=4"
+      }
+    },
+    "release": {
+      "tag_name": "v3.8.12",
+      "name": "v3.8.12",
+      "body": "## Upgrade notice\n\nPlugins that rely on the desktop main menu’s previous identifier, `barWorkspace`, should use `barMainMenu` for the button ID and menu events. [Details](https://github.com/siyuan-note/siyuan/issues/21544)\n\n## Overview\n\nThis release adds manual ordering for sibling tags and sorting by most recent addition in the tag panel. Mobile image preview gestures and controls are improved, and asset files can now be shared from mobile.\n\nThe desktop Markdown editor supports relative documen",
+      "html_url": "https://github.com/siyuan-note/siyuan/releases/tag/v3.8.12",
+      "published_at": "2026-11-24T06:56:52Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "siyuan-3.8.12-mac-arm64.dmg",
+          "browser_download_url": "https://github.com/siyuan-note/siyuan/releases/download/v3.8.12/siyuan-3.8.12-mac-arm64.dmg",
+          "size": 288887820,
+          "download_count": 34875,
+          "digest": "sha256:ad8f00c1df985d3079c6e8425c34b6eb3fff7a41f5c36fc900bc429586ea90af"
+        },
+        {
+          "name": "siyuan-3.8.12-linux-arm64.AppImage",
+          "browser_download_url": "https://github.com/siyuan-note/siyuan/releases/download/v3.8.12/siyuan-3.8.12-linux-arm64.AppImage",
+          "size": 282913020,
+          "download_count": 130,
+          "digest": "sha256:4d216f9128444cf59793c3714b012270348055beb9bddcb56e99178363296272"
+        },
+        {
+          "name": "siyuan-3.8.12-linux.AppImage",
+          "browser_download_url": "https://github.com/siyuan-note/siyuan/releases/download/v3.8.12/siyuan-3.8.12-linux.AppImage",
+          "size": 284734261,
+          "download_count": 1662,
+          "digest": "sha256:5dd611c0aa882816a946fbfe58f389b0da0691583cdef1815751468052814da7"
+        },
+        {
+          "name": "siyuan-3.8.12-mac.dmg",
+          "browser_download_url": "https://github.com/siyuan-note/siyuan/releases/download/v3.8.12/siyuan-3.8.12-mac.dmg",
+          "size": 287181431,
+          "download_count": 1414,
+          "digest": "sha256:b7a41c47cf09c7cd1b47d26b2eaa4264e0308a75e1b55603932e847a7529f94a"
+        },
+        {
+          "name": "siyuan-3.8.12-linux-arm64.deb",
+          "browser_download_url": "https://github.com/siyuan-note/siyuan/releases/download/v3.8.12/siyuan-3.8.12-linux-arm64.deb",
+          "size": 220865396,
+          "download_count": 402,
+          "digest": "sha256:da0cf342352ba830f2254d71010a0267ed6fe0bd442e5a04faae42ffdb30773a"
+        },
+        {
+          "name": "siyuan-3.8.12-linux.deb",
+          "browser_download_url": "https://github.com/siyuan-note/siyuan/releases/download/v3.8.12/siyuan-3.8.12-linux.deb",
+          "size": 231507336,
+          "download_count": 970,
+          "digest": "sha256:280f7e46e6bed0bd8f87905e659836a85e8b2f4562c6599c67152d631d571223"
+        },
+        {
+          "name": "siyuan-3.8.12-win-arm64.exe",
+          "browser_download_url": "https://github.com/siyuan-note/siyuan/releases/download/v3.8.12/siyuan-3.8.12-win-arm64.exe",
+          "size": 207199520,
+          "download_count": 659,
+          "digest": "sha256:0fe4181a0750bca6f012155426de3534e4ab8bb16c91c670207c57cbffaa1342"
+        },
+        {
+          "name": "siyuan-3.8.12-linux-arm64.rpm",
+          "browser_download_url": "https://github.com/siyuan-note/siyuan/releases/download/v3.8.12/siyuan-3.8.12-linux-arm64.rpm",
+          "size": 189055885,
+          "download_count": 78,
+          "digest": "sha256:998eb7746cdf90e92525bb40b8ca721815f64de7ad26ee9e0d267c025162e89f"
+        },
+        {
+          "name": "siyuan-3.8.12-win.exe",
+          "browser_download_url": "https://github.com/siyuan-note/siyuan/releases/download/v3.8.12/siyuan-3.8.12-win.exe",
+          "size": 243737040,
+          "download_count": 26385,
+          "digest": "sha256:1cc059f6543cb5ea52b84545fe01736b60408a647c8d0c440b6a1997bc5e598a"
+        },
+        {
+          "name": "siyuan-3.8.12-linux.rpm",
+          "browser_download_url": "https://github.com/siyuan-note/siyuan/releases/download/v3.8.12/siyuan-3.8.12-linux.rpm",
+          "size": 200006333,
+          "download_count": 156,
+          "digest": "sha256:9defa41cbf0ac6e2e6a293ef5efb831b0768a1b701216a937367baf91dce94c7"
+        },
+        {
+          "name": "siyuan-3.8.12-linux-arm64.tar.gz",
+          "browser_download_url": "https://github.com/siyuan-note/siyuan/releases/download/v3.8.12/siyuan-3.8.12-linux-arm64.tar.gz",
+          "size": 278551195,
+          "download_count": 82,
+          "digest": "sha256:50fbbe430ace8ee18fe145a8a400c2a469c855483f026eb40d68d2f53f05fd85"
+        },
+        {
+          "name": "siyuan-3.8.12-linux.tar.gz",
+          "browser_download_url": "https://github.com/siyuan-note/siyuan/releases/download/v3.8.12/siyuan-3.8.12-linux.tar.gz",
+          "size": 280775807,
+          "download_count": 214,
+          "digest": "sha256:a60bbba4f90d9bfc79a350bcfa2e1ecf422d5d423465efa62b4f18dd9a31f2f4"
+        }
+      ]
+    }
+  },
+  {
+    "category": "Development",
+    "trust_score": 86,
+    "security_flags": [
+      "osi-license",
+      "sha256-verified",
+      "verified-org",
+      "mature-repo"
+    ],
+    "repo": {
+      "full_name": "zellij-org/zellij",
+      "name": "zellij",
+      "description": "A terminal workspace with batteries included",
+      "html_url": "https://github.com/zellij-org/zellij",
+      "homepage": "https://zellij.dev",
+      "stargazers_count": 36370,
+      "pushed_at": "2026-11-30T15:30:10Z",
+      "created_at": "2020-09-01T14:04:28Z",
+      "fork": false,
+      "archived": false,
+      "disabled": false,
+      "topics": [
+        "multiplexer",
+        "terminal",
+        "workspace"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
+      "owner": {
+        "login": "zellij-org",
+        "avatar_url": "https://avatars.githubusercontent.com/u/73778475?v=4"
+      }
+    },
+    "release": {
+      "tag_name": "v0.46.1",
+      "name": "Release v0.46.1",
+      "body": "This is a patch version mainly set out to address various issues that came up in the latest `0.46.0` release. The one major feature addition is the `zellij events` CLI command which allows CLI users to listen to Zellij events just like plugins (eg. new pane opened, tabs reordered, focus changed, etc.) and get a response in a structured `json` format. More info in the [docs](https://zellij.dev/documentation/zellij-events.html).\r\n\r\n**Full Changelog**: https://github.com/zellij-org/zellij/compare/v",
+      "html_url": "https://github.com/zellij-org/zellij/releases/tag/v0.46.1",
+      "published_at": "2026-11-24T07:48:25Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "zellij-x86_64-pc-windows-msvc-installer.msi",
+          "browser_download_url": "https://github.com/zellij-org/zellij/releases/download/v0.46.1/zellij-x86_64-pc-windows-msvc-installer.msi",
+          "size": 32755712,
+          "download_count": 1908,
+          "digest": "sha256:7daaee8364a6da0be0baef4245130a83f7390e8850dc10a966b1e047b6175160"
+        },
+        {
+          "name": "zellij-no-web-x86_64-pc-windows-msvc-installer.msi",
+          "browser_download_url": "https://github.com/zellij-org/zellij/releases/download/v0.46.1/zellij-no-web-x86_64-pc-windows-msvc-installer.msi",
+          "size": 30285824,
+          "download_count": 50,
+          "digest": "sha256:bfea7c98aa16c610d45dad5eb602b66dbca19ac88cd291174e96c93793cb94bf"
+        },
+        {
+          "name": "zellij-x86_64-unknown-linux-gnu.tar.gz",
+          "browser_download_url": "https://github.com/zellij-org/zellij/releases/download/v0.46.1/zellij-x86_64-unknown-linux-gnu.tar.gz",
+          "size": 39237903,
+          "download_count": 5045,
+          "digest": "sha256:5bbfb977f383b78e9c3cc9342511f9a84d05f2283fb53f158737dcea2d59e2a6"
+        },
+        {
+          "name": "zellij-x86_64-unknown-linux-musl.tar.gz",
+          "browser_download_url": "https://github.com/zellij-org/zellij/releases/download/v0.46.1/zellij-x86_64-unknown-linux-musl.tar.gz",
+          "size": 36852971,
+          "download_count": 4624,
+          "digest": "sha256:1633211357c236053b51d1ae6415c23f7ff71aaae8e087315e499ceca1b17fa4"
+        },
+        {
+          "name": "zellij-x86_64-pc-windows-msvc.zip",
+          "browser_download_url": "https://github.com/zellij-org/zellij/releases/download/v0.46.1/zellij-x86_64-pc-windows-msvc.zip",
+          "size": 37445466,
+          "download_count": 1549,
+          "digest": "sha256:a2fe1b52ba8cd08d75a3a7ee8b9ecf66d8a8bbaf65ed6096a506f65a69a2c77b"
+        },
+        {
+          "name": "zellij-no-web-x86_64-unknown-linux-musl.tar.gz",
+          "browser_download_url": "https://github.com/zellij-org/zellij/releases/download/v0.46.1/zellij-no-web-x86_64-unknown-linux-musl.tar.gz",
+          "size": 33778975,
+          "download_count": 418,
+          "digest": "sha256:f3819946d8fd129b46c68890413168bf3abe13f797e620627d7d569b7565f0bf"
+        },
+        {
+          "name": "zellij-no-web-x86_64-unknown-linux-gnu.tar.gz",
+          "browser_download_url": "https://github.com/zellij-org/zellij/releases/download/v0.46.1/zellij-no-web-x86_64-unknown-linux-gnu.tar.gz",
+          "size": 36154675,
+          "download_count": 194,
+          "digest": "sha256:bff10cefe29799113a9ca5fbd55ccbf5b428224f8e6208a55ad8418a9dfdd229"
+        },
+        {
+          "name": "zellij-no-web-x86_64-pc-windows-msvc.zip",
+          "browser_download_url": "https://github.com/zellij-org/zellij/releases/download/v0.46.1/zellij-no-web-x86_64-pc-windows-msvc.zip",
+          "size": 34440148,
+          "download_count": 123,
+          "digest": "sha256:80a61e0b1cfbc51751a44d9b23d9c7f0ad917826dfe808a073b85df92b8a4473"
+        },
+        {
+          "name": "zellij-aarch64-unknown-linux-musl.tar.gz",
+          "browser_download_url": "https://github.com/zellij-org/zellij/releases/download/v0.46.1/zellij-aarch64-unknown-linux-musl.tar.gz",
+          "size": 35760072,
+          "download_count": 1365,
+          "digest": "sha256:5371af1eae34a22da0fdc0a2d4c4bff648e3e75345adb341f14d93d678487c5c"
+        },
+        {
+          "name": "zellij-aarch64-unknown-linux-gnu.tar.gz",
+          "browser_download_url": "https://github.com/zellij-org/zellij/releases/download/v0.46.1/zellij-aarch64-unknown-linux-gnu.tar.gz",
+          "size": 38150091,
+          "download_count": 472,
+          "digest": "sha256:f2ff1bc9dddda79d7c019dfb17f95b3c8a180b1fb2011ee339c6882711ae9bbd"
+        },
+        {
+          "name": "zellij-no-web-aarch64-unknown-linux-musl.tar.gz",
+          "browser_download_url": "https://github.com/zellij-org/zellij/releases/download/v0.46.1/zellij-no-web-aarch64-unknown-linux-musl.tar.gz",
+          "size": 32925765,
+          "download_count": 85,
+          "digest": "sha256:c0d303cc8a8af1ac3ffb41be5b96fecdb7658ac0131ea03902039bcc4a0fc7cd"
+        },
+        {
+          "name": "zellij-no-web-aarch64-unknown-linux-gnu.tar.gz",
+          "browser_download_url": "https://github.com/zellij-org/zellij/releases/download/v0.46.1/zellij-no-web-aarch64-unknown-linux-gnu.tar.gz",
+          "size": 35265720,
+          "download_count": 32,
+          "digest": "sha256:39b501854478d35ddee9fa7ad89cd7453fd404f902dbe37369a21812ad7aa401"
+        },
+        {
+          "name": "zellij-x86_64-apple-darwin.tar.gz",
+          "browser_download_url": "https://github.com/zellij-org/zellij/releases/download/v0.46.1/zellij-x86_64-apple-darwin.tar.gz",
+          "size": 35387333,
+          "download_count": 207,
+          "digest": "sha256:39230d4f8306643c6051e76884bb5b1f038e0d41291862da62c9b1830c9a1504"
+        },
+        {
+          "name": "zellij-no-web-x86_64-apple-darwin.tar.gz",
+          "browser_download_url": "https://github.com/zellij-org/zellij/releases/download/v0.46.1/zellij-no-web-x86_64-apple-darwin.tar.gz",
+          "size": 32323324,
+          "download_count": 62,
+          "digest": "sha256:8d84eed1413f04a5950310df365ec53c121c412a5a29745a4c81d8710b12418c"
+        },
+        {
+          "name": "zellij-aarch64-apple-darwin.tar.gz",
+          "browser_download_url": "https://github.com/zellij-org/zellij/releases/download/v0.46.1/zellij-aarch64-apple-darwin.tar.gz",
+          "size": 34443047,
+          "download_count": 1284,
+          "digest": "sha256:97ace8e179b98576debd963870424cf208e1ef4fc9bd6180e3c73ff1d798087d"
+        },
+        {
+          "name": "zellij-no-web-aarch64-apple-darwin.tar.gz",
+          "browser_download_url": "https://github.com/zellij-org/zellij/releases/download/v0.46.1/zellij-no-web-aarch64-apple-darwin.tar.gz",
+          "size": 31593980,
+          "download_count": 60,
+          "digest": "sha256:c7180855182bfed0b25757bc4e63d9957f2988ae41685dc3ba0ffa6289d7128d"
+        },
+        {
+          "name": "zellij-desktop-files.tar.gz",
+          "browser_download_url": "https://github.com/zellij-org/zellij/releases/download/v0.46.1/zellij-desktop-files.tar.gz",
+          "size": 103010,
+          "download_count": 66,
+          "digest": "sha256:3651904bb63ca58f2f365daa0fd1196965728156414d33d8a8057069a9b71c12"
+        }
+      ]
+    }
+  },
+  {
+    "category": "Development",
+    "trust_score": 73,
+    "security_flags": [
+      "osi-license",
+      "sha256-verified",
+      "verified-org",
+      "mature-repo"
+    ],
+    "repo": {
+      "full_name": "WinMerge/winmerge",
+      "name": "winmerge",
+      "description": "WinMerge is an Open Source differencing and merging tool for Windows. WinMerge can compare both folders and files, presenting differences in a visual text format that is easy to understand and handle.",
+      "html_url": "https://github.com/WinMerge/winmerge",
+      "homepage": "https://winmerge.org/",
+      "stargazers_count": 9421,
+      "pushed_at": "2026-11-30T14:12:47Z",
+      "created_at": "2014-11-11T16:38:42Z",
+      "fork": false,
+      "archived": false,
+      "disabled": false,
+      "topics": [
+        "c-plus-plus",
+        "compare-files",
+        "csv",
+        "csv-comparison",
+        "csv-diff",
+        "csv-files",
+        "diff",
+        "editor",
+        "image",
+        "image-comparison",
+        "image-diff",
+        "merge"
+      ],
+      "license": {
+        "spdx_id": "GPL-2.0",
+        "name": "GNU General Public License v2.0"
+      },
+      "owner": {
+        "login": "WinMerge",
+        "avatar_url": "https://avatars.githubusercontent.com/u/32286726?v=4"
+      }
+    },
+    "release": {
+      "tag_name": "v2.16.60.2",
+      "name": "v2.16.60.2 (2026.11)",
+      "body": "![GitHub Releases (by Release)](https://img.shields.io/github/downloads/WinMerge/winmerge/v2.16.60.2/total)\r\n\r\n# WinMerge 2.16.60.2 Release Notes\r\n\r\n* [About This Release](#about-this-release)\r\n* [What Is New in 2.16.60.2?](#what-is-new-in-216602)\r\n* [What Is New in 2.16.60?](#what-is-new-in-21660)\r\n* [What Is New in 2.16.59 Beta?](#what-is-new-in-21659-beta)\r\n* [Known issues](#known-issues)\r\n\r\nNovember 2026\r\n\r\n## About This Release\r\n\r\nThis is a WinMerge 2.16.60.2 stable release.\r\n\r\nThis release",
+      "html_url": "https://github.com/WinMerge/winmerge/releases/tag/v2.16.60.2",
+      "published_at": "2026-11-27T13:53:16Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "WinMerge-2.16.60.2-x64-Setup.exe",
+          "browser_download_url": "https://github.com/WinMerge/winmerge/releases/download/v2.16.60.2/WinMerge-2.16.60.2-x64-Setup.exe",
+          "size": 18728120,
+          "download_count": 37716,
+          "digest": "sha256:7b31e9fe35c8be9537237ba30a6b67941855ff0a47721432cc7dde1743f20b34"
+        },
+        {
+          "name": "WinMerge-2.16.60.2-x64-PerUser-Setup.exe",
+          "browser_download_url": "https://github.com/WinMerge/winmerge/releases/download/v2.16.60.2/WinMerge-2.16.60.2-x64-PerUser-Setup.exe",
+          "size": 18728640,
+          "download_count": 9754,
+          "digest": "sha256:a1212fd437684dcada6303834277e3f4ea27de88bda4776448dc1833ae143380"
+        },
+        {
+          "name": "WinMerge-2.16.60.2-ARM64-Setup.exe",
+          "browser_download_url": "https://github.com/WinMerge/winmerge/releases/download/v2.16.60.2/WinMerge-2.16.60.2-ARM64-Setup.exe",
+          "size": 19498720,
+          "download_count": 980,
+          "digest": "sha256:61fd3645d4b3208e48f247843cdc2eb07c48f1e685574ea97504730dff6ebcb3"
+        },
+        {
+          "name": "WinMerge-2.16.60.2-Setup.exe",
+          "browser_download_url": "https://github.com/WinMerge/winmerge/releases/download/v2.16.60.2/WinMerge-2.16.60.2-Setup.exe",
+          "size": 17653536,
+          "download_count": 11098,
+          "digest": "sha256:52c7293dd2aa78aea286706866ff6f45d95676be249d6d3fd6419a2d6631c738"
+        },
+        {
+          "name": "winmerge-2.16.60.2-x64-exe.zip",
+          "browser_download_url": "https://github.com/WinMerge/winmerge/releases/download/v2.16.60.2/winmerge-2.16.60.2-x64-exe.zip",
+          "size": 26450682,
+          "download_count": 3425,
+          "digest": "sha256:efffb5e08fa0e4fa8035ea57dac811a2d23927063baa6e63998fa8b621b27934"
+        },
+        {
+          "name": "winmerge-2.16.60.2-ARM64-exe.zip",
+          "browser_download_url": "https://github.com/WinMerge/winmerge/releases/download/v2.16.60.2/winmerge-2.16.60.2-ARM64-exe.zip",
+          "size": 25488518,
+          "download_count": 186,
+          "digest": "sha256:ae5b9b64d5cb32bc7cd4b092e94958e2f0d9e313f8ed3eb6dc4d34433099f8fe"
+        },
+        {
+          "name": "winmerge-2.16.60.2-exe.zip",
+          "browser_download_url": "https://github.com/WinMerge/winmerge/releases/download/v2.16.60.2/winmerge-2.16.60.2-exe.zip",
+          "size": 24870154,
+          "download_count": 745,
+          "digest": "sha256:926086492b708991a5404dd3348771839073611ec6e1c63466483e28a60feb2e"
+        },
+        {
+          "name": "winmerge-2.16.60.2-ARM-exe.zip",
+          "browser_download_url": "https://github.com/WinMerge/winmerge/releases/download/v2.16.60.2/winmerge-2.16.60.2-ARM-exe.zip",
+          "size": 24899320,
+          "download_count": 69,
+          "digest": "sha256:0952641e141b77ab7b27d8482de3d0609d72682a367c4ef2cab7a29ead176700"
+        }
+      ]
+    }
   }
 ]
