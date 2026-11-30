@@ -2,11 +2,11 @@ import { defineConfig } from 'vite';
 import { resolve } from 'path';
 
 export default defineConfig({
-  root: resolve(__dirname, 'web'),
+  root: resolve(import.meta.dirname, 'web'),
   base: './',
   resolve: {
     alias: {
-      '@': resolve(__dirname, './web/src'),
+      '@': resolve(import.meta.dirname, './web/src'),
     },
   },
   server: {
@@ -14,7 +14,7 @@ export default defineConfig({
     strictPort: true,
   },
   build: {
-    outDir: resolve(__dirname, 'dist'),
+    outDir: resolve(import.meta.dirname, 'dist'),
     emptyOutDir: true,
   },
 });

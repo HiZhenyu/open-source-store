@@ -77,7 +77,7 @@ Publicada automaticamente no **GitHub Pages** a cada push na `main` (workflow [`
 
 ## Executando o Projeto
 
-Pré-requisitos: **Rust** (stable >= 1.77), **Node.js** (18+) e os [pré-requisitos do Tauri 2.0](https://v2.tauri.app/start/prerequisites/).
+Pré-requisitos: **Rust** (stable >= 1.77), **Node.js** (20.19+ ou 22+) e os [pré-requisitos do Tauri 2.0](https://v2.tauri.app/start/prerequisites/).
 
 ```bash
 npm install

@@ -4,7 +4,7 @@ Obrigado pelo interesse em contribuir!
 
 ## Pré-requisitos
 
-- **Node.js** 18+
+- **Node.js** 20.19+ (ou 22+)
 - **Rust** (stable, >= 1.77) com `rustfmt` e `clippy`
 - Dependências de sistema do [Tauri 2.0](https://v2.tauri.app/start/prerequisites/) (WebView2 no Windows; `webkit2gtk` no Linux)
 
