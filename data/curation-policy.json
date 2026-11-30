@@ -194,6 +194,7 @@
     ".sha256sum",
     ".sha1",
     ".sha512",
+    ".sha512sum",
     ".md5",
     ".zsync",
     ".ddeb",
