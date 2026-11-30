@@ -95,5 +95,5 @@ cargo test
 ## Documentação e Contribuição
 
 - Arquitetura técnica: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md)
-- Guia de contribuição: [`CONTRIBUTING.md`](CONTRIBUTING.md)
+- Guia de contribuição: [`CONTRIBUTING.pt-BR.md`](CONTRIBUTING.pt-BR.md) · [English](CONTRIBUTING.md)
 - Licença: [MIT](LICENSE)

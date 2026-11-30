@@ -1,14 +1,14 @@
-## Descrição da Mudança
-<!-- Descreva com clareza o que foi alterado e o motivo desta mudança (mínimo 20 caracteres). -->
+## Change Description
+<!-- Clearly describe what was changed and why (minimum 20 characters). -->
 
-## Tipo de Mudança
-- [ ] Correção de bug (Bug fix)
-- [ ] Nova funcionalidade (Feature)
-- [ ] Refatoração / Melhoria
-- [ ] Documentação
+## Type of Change
+- [ ] Bug fix
+- [ ] New feature
+- [ ] Refactoring / Improvement
+- [ ] Documentation
 
-## Checklist de Rigor
-- [ ] Li e entendi o escopo do repositório.
-- [ ] Testei minhas alterações localmente.
-- [ ] Esta mudança não introduz segredos, credenciais ou código quebrado.
-- [ ] Estou ciente do limite máximo de 5 Pull Requests (abertos + mergeados) por conta do GitHub neste repositório.
+## Rigor Checklist
+- [ ] I read and understand the repository scope and guidelines.
+- [ ] I tested my changes locally.
+- [ ] This change introduces no secrets, credentials, or broken code.
+- [ ] I acknowledge the repository limit of 5 Pull Requests (open + merged) per external GitHub account.
