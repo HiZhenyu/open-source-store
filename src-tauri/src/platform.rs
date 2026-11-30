@@ -44,6 +44,7 @@ const BLOCKED_ASSET_EXTENSIONS: &[&str] = &[
     ".sha256sum",
     ".sha1",
     ".sha512",
+    ".sha512sum",
     ".md5",
     ".zsync",
     ".ddeb",
@@ -355,6 +356,7 @@ mod tests {
             asset("install.ps1"),
             asset("setup.sh"),
             asset("app-windows-x64.exe.sha256"),
+            asset("Rancher.Desktop.Setup.1.25.0.msi.sha512sum"),
             asset("app-release.apk"),
             asset("app-source-code.zip"),
         ];

@@ -53,7 +53,7 @@ const FLAGSHIP_SEEDS = [
   'usebruno/bruno', 'Kong/insomnia', 'mountain-loop/yaak', 'mockoon/mockoon',
   'hoppscotch/hoppscotch', 'altair-graphql/altair', 'emqx/MQTTX', 'thomasnordquist/MQTT-Explorer',
   'git-ecosystem/git-credential-manager', 'jesseduffield/lazygit', 'gitbutlerapp/gitbutler',
-  'extrawurst/gitui', 'jesseduffield/lazydocker', 'derailed/k9s', 'cli/cli',
+  'extrawurst/gitui', 'jesseduffield/lazydocker', 'rancher-sandbox/rancher-desktop', 'derailed/k9s', 'cli/cli',
   'BurntSushi/ripgrep', 'sharkdp/bat', 'sharkdp/fd', 'sharkdp/hyperfine',
   'junegunn/fzf', 'starship/starship', 'atuinsh/atuin', 'astral-sh/uv', 'astral-sh/ruff',
   'oven-sh/bun', 'denoland/deno', 'jqlang/jq', 'mikefarah/yq', 'casey/just',
@@ -204,7 +204,7 @@ const UNSUPPORTED_OS_RE = /(?:^|[._-])(freebsd\d*|openbsd|netbsd|dragonfly|solar
 const SOURCE_ARCHIVE_RE = /(?:^|[._-])(src|sources?|source[-_]?code)(?:[._-]|$)/i;
 const DEBUG_OR_META_RE = /(?:^|[._-])(pdb|pdbs|dsym|dsyms|dbgsym|debugsymbols)(?:[._-]|$)/i;
 const ARCHIVE_EXT_RE = /\.(zip|tar\.gz|tgz|tar\.xz|txz|tar\.bz2|bz2|7z)$/i;
-const META_EXT_RE = /\.(ddeb|zsync|sha1|sha256|sha512|md5|xml|md|jsonl|desktop|pacman|fpk|aab|aar)$/i;
+const META_EXT_RE = /\.(ddeb|zsync|sha1|sha256|sha256sum|sha512|sha512sum|md5|xml|md|jsonl|desktop|pacman|fpk|aab|aar)$/i;
 const MAX_SEED_ASSETS = 60;
 const PER_PLATFORM_QUOTA = 20;
 
